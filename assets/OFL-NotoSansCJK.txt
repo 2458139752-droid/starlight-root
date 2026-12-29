@@ -1,0 +1,7 @@
+SansSC.ttf is a subset of Noto Sans CJK SC (Regular).
+Source: Google Noto Fonts / Adobe Source Han Sans, via Debian fonts-noto-cjk.
+Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Licensed under the SIL Open Font License, Version 1.1.
+Full license text: https://openfontlicense.org/open-font-license-official-text/
+Subset contains only the glyphs used by this panel (Latin, digits,
+punctuation and the Chinese characters in the UI strings).
